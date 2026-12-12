@@ -1,0 +1,10 @@
+[
+  {"surface_m2": 50, "bedrooms": 1, "age_years": 12, "price_mad": 262000},
+  {"surface_m2": 65, "bedrooms": 2, "age_years": 4, "price_mad": 381000},
+  {"surface_m2": 80, "bedrooms": 2, "age_years": 20, "price_mad": 408000},
+  {"surface_m2": 95, "bedrooms": 3, "age_years": 8, "price_mad": 539000},
+  {"surface_m2": 110, "bedrooms": 2, "age_years": 3, "price_mad": 609000},
+  {"surface_m2": 130, "bedrooms": 4, "age_years": 25, "price_mad": 683000},
+  {"surface_m2": 150, "bedrooms": 3, "age_years": 15, "price_mad": 793000},
+  {"surface_m2": 180, "bedrooms": 5, "age_years": 10, "price_mad": 998000}
+]

@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# .NET and Visual Studio
+bin/
+obj/
+.vs/
+*.csproj.user
+
+# Generated training reports
+house_prices_debug_results.csv
+house_prices_multi_input_results.csv
+house_prices_results.csv

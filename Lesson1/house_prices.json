@@ -1,0 +1,10 @@
+[
+  {"surface_m2": 50, "price_mad": 310000},
+  {"surface_m2": 65, "price_mad": 390000},
+  {"surface_m2": 80, "price_mad": 495000},
+  {"surface_m2": 95, "price_mad": 560000},
+  {"surface_m2": 110, "price_mad": 670000},
+  {"surface_m2": 130, "price_mad": 790000},
+  {"surface_m2": 150, "price_mad": 895000},
+  {"surface_m2": 180, "price_mad": 1080000}
+]
